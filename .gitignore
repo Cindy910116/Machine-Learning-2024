@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+
+# MNIST raw files
+*.idx3-ubyte_
+*.idx1-ubyte_
+
+# datasets
+Yale_Face_Database/
+*.zip
+
+# mac
+.DS_Store
+__MACOSX/
+
+# logs
+*.log
+
+# large outputs
+*.pth
+*.pt
